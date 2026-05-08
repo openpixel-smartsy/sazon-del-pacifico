@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú</title>
+  <meta name="description" content="Carta del restaurante">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body>
+  <header id="header" class="header fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="#menu" class="logo d-inline-flex align-items-center" aria-label="Ir al menú">
+        <img src="assets/img/logo.png" alt="Restaurantly">
+      </a>
+
+      <nav id="navmenu" class="navmenu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#menu" class="active">Menú</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu" class="menu section">
+      <div class="container section-title">
+        <h2>Menú</h2>
+        <p>Nuestra carta</p>
+      </div>
+
+      <!-- Sticky fuera del layout Isotope para que no quede atrapado por el alto de la fila -->
+      <div class="menu-filter-sticky" aria-label="Filtros de menú">
+        <div class="container">
+          <ul class="menu-filters isotope-filters">
+            <li data-filter="*" class="filter-active">Todos</li>
+            <li data-filter=".filter-starters">Entradas</li>
+            <li data-filter=".filter-specialty">Platos fuertes</li>
+            <li data-filter=".filter-salads">Ensaladas</li>
+            <li data-filter=".filter-drinks">Bebidas</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+        <div class="row isotope-container gy-4">
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/menu/lobster-bisque.jpg" class="menu-img" alt="Lobster Bisque" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Lobster Bisque</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Lorem, deren, trataro, filede, nerada</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-specialty">
+            <img src="assets/img/menu/truchaFrita.webp" class="menu-img" alt="Trucha Frita" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Trucha Frita</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Acompañado de consomé de pescado, arroz con coco y guarnición a elegir.</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/menu/cake.jpg" class="menu-img" alt="Crab Cake" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Crab Cake</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">A delicate crab cake served on a toasted roll with lettuce and tartar sauce</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-salads">
+            <img src="assets/img/menu/caesar.jpg" class="menu-img" alt="Caesar Selections" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Caesar Selections</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Lorem, deren, trataro, filede, nerada</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-specialty">
+            <img src="assets/img/menu/tuscan-grilled.jpg" class="menu-img" alt="Tuscan Grilled" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Tuscan Grilled</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Grilled chicken with provolone, artichoke hearts, and roasted red pesto</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/menu/mozzarella.jpg" class="menu-img" alt="Mozzarella Stick" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Mozzarella Stick</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Lorem, deren, trataro, filede, nerada</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-salads">
+            <img src="assets/img/menu/greek-salad.jpg" class="menu-img" alt="Greek Salad" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Greek Salad</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Fresh spinach, crisp romaine, tomatoes, and Greek olives</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-salads">
+            <img src="assets/img/menu/spinach-salad.jpg" class="menu-img" alt="Spinach Salad" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Spinach Salad</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Fresh spinach with mushrooms, hard boiled egg, and warm bacon vinaigrette</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-specialty">
+            <img src="assets/img/menu/lobster-roll.jpg" class="menu-img" alt="Lobster Roll" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Lobster Roll</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Plump lobster meat, mayo and crisp lettuce on a toasted bulky roll</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-drinks">
+            <img src="assets/img/menu/limonada-de-Panela.jpeg" class="menu-img" alt="Spinach Salad" loading="lazy">
+            <div class="menu-content">
+              <a href="#">limonada de Panela</a><span>$5,000</span>
+            </div>
+            <div class="menu-ingredients">Agua, panlea, zumo de limón</div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-drinks">
+            <img src="assets/img/menu/lobster-roll.jpg" class="menu-img" alt="Lobster Roll" loading="lazy">
+            <div class="menu-content">
+              <a href="#">Lobster Roll</a><span>$25,000</span>
+            </div>
+            <div class="menu-ingredients">Plump lobster meat, mayo and crisp lettuce on a toasted bulky roll</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="container section-title">
+        <h2>Info</h2>
+        <p>Contáctanos</p>
+      </div>
+
+      <div class="map-wrapper">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3903.8650224083262!2d-75.67153701329013!3d4.536972079456384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e38f5ab1ed4b405%3A0x65b712d16b3d208e!2sLa%20Saz%C3%B3n%20del%20Pac%C3%ADfico!5e0!3m2!1ses-419!2sco!4v1778211431820!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <a href="" class="info-item d-flex">
+              <i class="bi bi-instagram flex-shrink-0"></i>
+              <div>
+                <h3>Instagram</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-6">
+            <a href="https://wa.me/573217815123" target="_blank" class="info-item d-flex">
+              <i class="bi bi-whatsapp flex-shrink-0"></i>
+              <div>
+                <h3>Whatsapp</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="info-item d-flex">
+              <i class="bi bi-clock flex-shrink-0"></i>
+              <div>
+                <p>Lunes-Sábado:<br>09:00 AM - 04:00 PM</p>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Volver arriba"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
